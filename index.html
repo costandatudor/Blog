@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Costanda Tudor | Blog & Portofoliu</title>
+
+<style>
+
+*{margin:0; padding:0; box-sizing:border-box; font-family:Segoe UI, sans-serif; scroll-behavior:smooth;}
+body{background:#0f0f0f;color:white;}
+
+/* NAVBAR */
+nav{
+position:fixed; top:0; width:100%; background:rgba(0,0,0,0.9);
+display:flex; justify-content:space-between; align-items:center; padding:15px 8%; z-index:1000;
+}
+nav h1{color:#00e0ff;}
+nav ul{display:flex; list-style:none;}
+nav ul li{margin-left:25px;}
+nav a{color:white; text-decoration:none; font-weight:600;}
+nav a:hover{color:#00e0ff;}
+
+/* HERO */
+.hero{
+min-height:100vh;
+display:flex; align-items:center; padding:120px 10%;
+background:linear-gradient(135deg,#000,#0d1b2a,#001d3d);
+}
+.hero-container{
+display:grid; grid-template-columns:1.2fr 1fr; gap:60px; align-items:center;
+}
+.hero-text h1{
+font-size:60px;
+background:linear-gradient(90deg,#00e0ff,#0077ff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+.hero-text h2{margin:15px 0; color:#aaa;}
+.hero-text p{line-height:1.7;font-size:18px;}
+.hero-buttons{margin-top:30px;}
+.hero-buttons button{
+padding:14px 26px;margin-right:10px;border:none;border-radius:25px;background:linear-gradient(90deg,#00e0ff,#0077ff);color:white;cursor:pointer;
+}
+.hero-image img{width:100%;border-radius:20px;box-shadow:0 20px 50px rgba(0,0,0,0.7);}
+
+/* SECTIONS */
+section{padding:90px 10%;}
+.title{font-size:35px;margin-bottom:40px;border-left:6px solid #00e0ff;padding-left:15px;}
+
+/* GRID */
+.grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:25px;}
+
+/* CARD */
+.card{background:#111;border-radius:12px;overflow:hidden;transition:.3s;}
+.card:hover{transform:translateY(-10px);}
+.card img{width:100%; height:180px; object-fit:cover;}
+.card-content{padding:20px;}
+.card-content h3{margin-bottom:10px;color:#00e0ff;}
+.card-content p{line-height:1.6; font-size:16px;}
+
+/* SKILLS */
+.skill{margin-bottom:20px;}
+.bar{height:8px;background:#333;border-radius:10px;overflow:hidden;}
+.fill{height:100%;background:linear-gradient(90deg,#00e0ff,#0077ff);width:0;}
+
+/* GALLERY */
+.gallery{display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:15px;}
+.gallery img{width:100%;border-radius:10px;transition:.3s;}
+.gallery img:hover{transform:scale(1.05);}
+
+/* CONTACT */
+.contact-container{display:grid; grid-template-columns:1fr 1fr; gap:40px;}
+.contact-info{background:#111; padding:30px; border-radius:10px;}
+.contact-info h3{color:#00e0ff; margin-bottom:10px;}
+form{display:flex; flex-direction:column;}
+input,textarea{margin-bottom:12px; padding:12px; border:none; border-radius:6px;}
+button{padding:12px;border:none;background:#00e0ff;color:black;font-weight:bold;cursor:pointer;}
+footer{text-align:center; padding:30px; background:black; margin-top:40px;}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+.hero-container{grid-template-columns:1fr;text-align:center;}
+.contact-container{grid-template-columns:1fr;}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<h1>Tudor.dev</h1>
+<ul>
+<li><a href="#projects">Proiecte</a></li>
+<li><a href="#blog">Articole</a></li>
+<li><a href="#gallery">Galerie</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<div class="hero-container">
+<div class="hero-text">
+<h1>Costanda Tudor</h1>
+<h2>Student Web Applications Administration</h2>
+<p>
+Sunt student în anul 4 la specialitatea Administrarea Aplicațiilor Web
+la Colegiul „Iulia Hasdeu”. Pasionat de tehnologie și programare, îmi dedic timpul
+creării de aplicații web interactive, site-uri responsive și proiecte digitale inovatoare.
+<br><br>
+În paralel cu studiile lucrez ca barman la restaurantul Zero, experiență care m-a învățat disciplina,
+comunicarea și gestionarea situațiilor complexe, abilități pe care le aplic și în dezvoltarea web.
+</p>
+<div class="hero-buttons">
+<button onclick="document.querySelector('#projects').scrollIntoView()">Vezi proiectele</button>
+<button onclick="document.querySelector('#contact').scrollIntoView()">Contact</button>
+</div>
+</div>
+<div class="hero-image">
+<img src="./unnamed.jpg" alt="Costanda Tudor">
+</div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<h2 class="title">Proiectele mele</h2>
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+<div class="card-content">
+<h3>Website Portofoliu</h3>
+<p>
+Un website personal modern pentru prezentarea proiectelor și experienței în dezvoltare web.
+Include secțiuni interactive, animații, design responsive și blog integrat.
+Ideal pentru a demonstra abilități HTML, CSS și JavaScript.
+</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c">
+<div class="card-content">
+<h3>Mini Blog Platform</h3>
+<p>
+O aplicație web simplă de tip blog, unde utilizatorii pot citi articole despre programare și tehnologie.
+Include posibilitate de adăugare articole și structură organizată pentru categorii.
+</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475">
+<div class="card-content">
+<h3>Landing Page Modern</h3>
+<p>
+Landing page creat pentru prezentarea unui produs digital, cu design curat, animații elegante
+și interacțiuni care captează atenția vizitatorului.
+Optimizează experiența utilizatorului și conversia.
+</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- BLOG -->
+<section id="blog">
+<h2 class="title">Articole</h2>
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97">
+<div class="card-content">
+<h3>Drumul meu spre programare</h3>
+<p>
+Povestea mea despre cum am descoperit programarea și dezvoltarea web.
+De la primele linii de HTML până la proiectele complexe, explic cum am evoluat
+și ce m-a motivat să continui în IT.
+</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1537432376769-00a3c0b0f2a3">
+<div class="card-content">
+<h3>Primul meu website</h3>
+<p>
+Experiența de a crea primul website de la zero, provocările întâmpinate
+și cum am învățat să aplic CSS și JavaScript pentru a crea un design modern
+și interactiv.
+</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c">
+<div class="card-content">
+<h3>De ce iubesc dezvoltarea web</h3>
+<p>
+Dezvoltarea web combină creativitatea cu logica și permite crearea
+de aplicații și site-uri utile. Articolul detaliază motivele pentru care
+am ales să urmez această carieră și ce perspective văd pentru viitor.
+</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+<h2 class="title">Galerie</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7">
+<img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4">
+<img src="https://images.unsplash.com/photo-1484417894907-623942c8ee29">
+<img src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f">
+<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2 class="title">Contact</h2>
+<div class="contact-container">
+<div class="contact-info">
+<h3>Informații</h3>
+<p><b>Nume:</b> Costanda Tudor</p>
+<p><b>Email:</b> tudor@email.com</p>
+<p><b>Telefon:</b> +373 000 000</p>
+<p><b>Locație:</b> Moldova</p>
+<p>Pentru colaborări, întrebări sau proiecte web, mă poți contacta prin formularul de alături.</p>
+</div>
+<form>
+<input placeholder="Numele tău">
+<input placeholder="Email">
+<input placeholder="Subiect">
+<textarea rows="6" placeholder="Mesaj"></textarea>
+<button>Trimite mesaj</button>
+</form>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Costanda Tudor | Web Developer Journey</p>
+</footer>
+
+</body>
+</html>
